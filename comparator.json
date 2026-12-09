@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ToeplitzSpectralValueJumps.toeplitzOp_laurentOfPoly",
+    "ToeplitzSpectralValueJumps.spectrum_toeplitzPolyOp",
+    "ToeplitzSpectralValueJumps.satisfiesBGConjecture23_of_isConnected_resolventSet",
+    "ToeplitzSpectralValueJumps.cubic_bgConjecture23_counterexample",
+    "ToeplitzSpectralValueJumps.cubic_orthogonalProjection_counterexample",
+    "ToeplitzSpectralValueJumps.isConnected_resolventSet_of_bandSpan_le_two",
+    "ToeplitzSpectralValueJumps.satisfiesBGConjecture23_of_bandSpan_le_two",
+    "ToeplitzSpectralValueJumps.three_le_bandSpan_cubicPoly",
+    "ToeplitzSpectralValueJumps.exists_rankOne_compact_hole_selector",
+    "ToeplitzSpectralValueJumps.exists_compact_counterexample_iff_not_isConnected_resolventSet"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

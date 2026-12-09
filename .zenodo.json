@@ -1,0 +1,55 @@
+{
+  "title": "Sharp Bandwidth Threshold and Hole Selection for Toeplitz Spectral Value Jumps (Lean 4)",
+  "description": "Standalone Lean 4.35.0 formalization over Mathlib refuting Bottcher and Grudsky's Conjecture 2.3 (Linear Algebra Appl. 351-352, 2002, p. 102), establishing the sharp Laurent band span threshold p + q = 3 for half-line banded Toeplitz operators on ell^2(N), and proving an exact single-hole selection criterion for all analytic polynomial Toeplitz operators a(S). Includes both rank-one compact and orthogonal-projection counterexamples for the cubic symbol a(z) = (z + 11/10)^3 + (z + 11/10)/16 with exact open- and closed-ball spectral value set jumps of Hausdorff distance at least 1/1000, connectedness of the resolvent set for all banded Laurent symbols of band span p + q <= 2, and the exact characterization that compact channels violating Conjecture 2.3 exist for a(S) if and only if (sigma(a(S)))^c is disconnected. Verified in Lean 4.35.0 with zero sorry outside Challenge.lean, zero native_decide, and only the three standard axioms (propext, Classical.choice, Quot.sound).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Tanaka, Toru",
+      "orcid": "0009-0000-1892-9641"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "Toeplitz operators",
+    "spectral value sets",
+    "pseudospectra",
+    "Bottcher-Grudsky conjecture",
+    "Hardy space",
+    "rank-one perturbations",
+    "operator theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/S0024-3795(01)00444-X",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/1.9780898717853",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4064/sm203-3-3",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2610.33630",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1016/0167-6911(93)90115-M",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1098/rspa.2000.0568",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}
